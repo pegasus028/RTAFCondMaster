@@ -1,0 +1,222 @@
+[
+  {
+    "scenario": "MRO",
+    "prompt": "If you update the proposal with the fixed exchange rate, ___ [1st]",
+    "correct": "I will forward it for approval.",
+    "distractors": [
+      "I would forward it...",
+      "I would have forwarded it...",
+      "I forwarded it..."
+    ],
+    "clue": "The 1st conditional describes a real future possibility. Use 'will + base verb'."
+  },
+  {
+    "scenario": "MRO",
+    "prompt": "If the exchange rate were more stable, ___ [2nd]",
+    "correct": "we would accept the higher cost.",
+    "distractors": [
+      "we will accept...",
+      "we would have accepted...",
+      "we accept..."
+    ],
+    "clue": "The 2nd conditional describes an unreal present. Use 'would + base verb'."
+  },
+  {
+    "scenario": "MRO",
+    "prompt": "If your firm had included the engine overhaul in the quote, ___ [3rd]",
+    "correct": "we would not have paused the negotiation.",
+    "distractors": [
+      "we will not pause...",
+      "we would not pause...",
+      "we did not pause..."
+    ],
+    "clue": "The 3rd conditional describes an unreal past. Use 'would have + past participle'."
+  },
+  {
+    "scenario": "MRO",
+    "prompt": "___, we will finalize the MRO contract tomorrow. [1st]",
+    "correct": "If the supplier agrees to the terms",
+    "distractors": [
+      "If the supplier agreed...",
+      "If the supplier had agreed...",
+      "If the supplier would agree..."
+    ],
+    "clue": "The 1st conditional uses the present simple in the if-clause."
+  },
+  {
+    "scenario": "MRO",
+    "prompt": "___, we would negotiate a better price for the overhaul. [2nd]",
+    "correct": "If we had more time before the deadline",
+    "distractors": [
+      "If we have...",
+      "If we had had...",
+      "If we will have..."
+    ],
+    "clue": "The 2nd conditional uses the past simple in the if-clause."
+  },
+  {
+    "scenario": "MRO",
+    "prompt": "___, we would have signed the agreement yesterday. [3rd]",
+    "correct": "If the invoice had been accurate",
+    "distractors": [
+      "If the invoice is...",
+      "If the invoice was...",
+      "If the invoice would be..."
+    ],
+    "clue": "The 3rd conditional uses the past perfect in the if-clause."
+  },
+  {
+    "scenario": "Logistics",
+    "prompt": "If our militaries shared a unified accounting software, ___ [2nd]",
+    "correct": "this consolidation would take half the time.",
+    "distractors": [
+      "this consolidation will take...",
+      "this consolidation would have taken...",
+      "this consolidation takes..."
+    ],
+    "clue": "The 2nd conditional describes an unreal present. Use 'would + base verb'."
+  },
+  {
+    "scenario": "Logistics",
+    "prompt": "If your team had submitted the transport receipts last Friday, ___ [3rd]",
+    "correct": "we would have closed the ledger by now.",
+    "distractors": [
+      "we will close...",
+      "we would close...",
+      "we closed..."
+    ],
+    "clue": "The 3rd conditional describes an unreal past. Use 'would have + past participle'."
+  },
+  {
+    "scenario": "Logistics",
+    "prompt": "If you send the digital files before 3:00 PM, ___ [1st]",
+    "correct": "I will process the final reimbursement.",
+    "distractors": [
+      "I would process...",
+      "I would have processed...",
+      "I processed..."
+    ],
+    "clue": "The 1st conditional describes a real future possibility. Use 'will + base verb'."
+  },
+  {
+    "scenario": "Logistics",
+    "prompt": "___, the variance analysis would be much easier to complete. [2nd]",
+    "correct": "If the allied forces provided standardized data",
+    "distractors": [
+      "If the allied forces provide...",
+      "If the allied forces had provided...",
+      "If the allied forces will provide..."
+    ],
+    "clue": "The 2nd conditional uses the past simple in the if-clause."
+  },
+  {
+    "scenario": "Logistics",
+    "prompt": "___, the reimbursement will be delayed until next month. [1st]",
+    "correct": "If the overhead costs are not approved",
+    "distractors": [
+      "If the overhead costs were not...",
+      "If the overhead costs had not been...",
+      "If the overhead costs would not be..."
+    ],
+    "clue": "The 1st conditional uses the present simple in the if-clause."
+  },
+  {
+    "scenario": "Logistics",
+    "prompt": "___, we would not have experienced a budget deficit. [3rd]",
+    "correct": "If the cross-billing had been calculated properly",
+    "distractors": [
+      "If the cross-billing is calculated...",
+      "If the cross-billing was calculated...",
+      "If the cross-billing calculates..."
+    ],
+    "clue": "The 3rd conditional uses the past perfect in the if-clause."
+  },
+  {
+    "scenario": "Logistics",
+    "prompt": "If the audit reveals any unapproved expenses, ___ [1st]",
+    "correct": "we will request an immediate refund.",
+    "distractors": [
+      "we would request...",
+      "we would have requested...",
+      "we requested..."
+    ],
+    "clue": "The 1st conditional describes a real future possibility. Use 'will + base verb'."
+  },
+  {
+    "scenario": "Asset",
+    "prompt": "If the defense regulations allowed it, ___ [2nd]",
+    "correct": "we would use the straight-line method.",
+    "distractors": [
+      "we will use...",
+      "we would have used...",
+      "we use..."
+    ],
+    "clue": "The 2nd conditional describes an unreal present. Use 'would + base verb'."
+  },
+  {
+    "scenario": "Asset",
+    "prompt": "If we had known about the rapid technological obsolescence, ___ [3rd]",
+    "correct": "we would have adjusted the amortization schedule.",
+    "distractors": [
+      "we will adjust...",
+      "we would adjust...",
+      "we adjusted..."
+    ],
+    "clue": "The 3rd conditional describes an unreal past. Use 'would have + past participle'."
+  },
+  {
+    "scenario": "Asset",
+    "prompt": "If the radar system has a shorter useful life than expected, ___ [1st]",
+    "correct": "the depreciation expense will increase significantly.",
+    "distractors": [
+      "the depreciation expense would increase...",
+      "the depreciation expense would have increased...",
+      "the depreciation expense increased..."
+    ],
+    "clue": "The 1st conditional describes a real future possibility. Use 'will + base verb'."
+  },
+  {
+    "scenario": "Asset",
+    "prompt": "___, the balance sheet would accurately reflect our current assets. [2nd]",
+    "correct": "If we recalculated the asset's residual value",
+    "distractors": [
+      "If we recalculate...",
+      "If we had recalculated...",
+      "If we will recalculate..."
+    ],
+    "clue": "The 2nd conditional uses the past simple in the if-clause."
+  },
+  {
+    "scenario": "Asset",
+    "prompt": "___, the auditors will flag the financial report. [1st]",
+    "correct": "If the depreciation schedule is incorrect",
+    "distractors": [
+      "If the depreciation schedule was...",
+      "If the depreciation schedule had been...",
+      "If the depreciation schedule would be..."
+    ],
+    "clue": "The 1st conditional uses the present simple in the if-clause."
+  },
+  {
+    "scenario": "Asset",
+    "prompt": "___, the equipment would not have lost its value so quickly. [3rd]",
+    "correct": "If regular maintenance had been performed",
+    "distractors": [
+      "If regular maintenance is performed...",
+      "If regular maintenance was performed...",
+      "If regular maintenance performed..."
+    ],
+    "clue": "The 3rd conditional uses the past perfect in the if-clause."
+  },
+  {
+    "scenario": "Asset",
+    "prompt": "If we apply the accelerated depreciation method, ___ [1st]",
+    "correct": "the tax liabilities will decrease this year.",
+    "distractors": [
+      "the tax liabilities would decrease...",
+      "the tax liabilities would have decreased...",
+      "the tax liabilities decreased..."
+    ],
+    "clue": "The 1st conditional describes a real future possibility. Use 'will + base verb'."
+  }
+]
